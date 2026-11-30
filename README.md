@@ -55,7 +55,7 @@ another entry in `adapters` with CSS selectors for its posts.
 ## Install with TestFlight (GitHub Actions)
 
 Uses the same signing secrets as the Trio Browser Build, set on the
-`mikemadden-looping` organization: `TEAMID`, `GH_PAT`, `FASTLANE_KEY_ID`,
+`mikemadden-apps` organization: `TEAMID`, `GH_PAT`, `FASTLANE_KEY_ID`,
 `FASTLANE_ISSUER_ID`, `FASTLANE_KEY`, `MATCH_PASSWORD`, plus the existing
 `Match-Secrets` repository. The repository must be public for organization
 secrets to reach it on a free GitHub plan.
